@@ -9,6 +9,8 @@ BasicChatbot/
 ├── OpenRouter.py   # Streamlit-based chatbot using OpenRouter API
 ├── practice.py     # Example script for Google GenAI (Gemini) integration
 ├── practice2.py    # Additional example script for Google GenAI (Gemini)
+├── requirements.txt # List of dependencies for the project
+├── .env             # Environment variables file (not included in version control)
 ```
 
 ## Prerequisites
